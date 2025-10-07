@@ -1,0 +1,22 @@
+# Educational Certificate Blockchain System Requirements
+# This project uses only Python standard library modules
+
+# Core Python version requirement
+# Python >= 3.7
+
+# Standard library modules used:
+# - hashlib (for SHA-256 hashing)
+# - json (for data export/import)
+# - datetime (for timestamps)
+# - tkinter (for GUI - usually included with Python)
+# - typing (for type hints)
+# - os (for system operations)
+# - sys (for system-specific parameters)
+
+# No external packages required!
+# All functionality is implemented using Python's built-in modules.
+
+# Optional: If you want to add development/testing tools:
+# pytest>=6.0.0  # For advanced testing (optional)
+# black>=21.0.0   # For code formatting (optional)
+# flake8>=3.8.0   # For code linting (optional)
